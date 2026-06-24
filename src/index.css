@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --theme-header-bg: #faf9f6;
+  --theme-header-border: rgba(231, 229, 228, 0.5);
+  --theme-header-text: #1c1917;
+  --theme-body-bg: #f5f5f4;
+  --theme-text-color: #292524;
+  --theme-card-bg: #ffffff;
+  --theme-card-border: rgba(231, 229, 228, 0.4);
+  --theme-feature-bg: #f4ecdb; /* Soft light antique gold tint */
+  --theme-feature-text: #8B1C13;
+  --theme-hero-overlay: rgba(245, 245, 244, 0.4);
+  --theme-divider: #D4AF37;
+  --theme-footer-bg: #faf9f6;
+  --theme-footer-text: #4e463d;
+  --theme-footer-heading: #1c1917;
+  --theme-footer-border: rgba(231, 229, 228, 0.8);
+  --brand-red: #8B1C13;
+  --brand-red-dark: #6C140E;
+  --brand-gold: #D4AF37;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Cinzel", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-dark: var(--brand-red-dark);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-light: #F3E5AB;
+  --color-brand-green: #2D5A27;
+  --color-brand-green-dark: #1F3F1B;
+  
+  /* Theme-specific custom mapping classes */
+  --color-theme-header: var(--theme-header-bg);
+  --color-theme-header-border: var(--theme-header-border);
+  --color-theme-header-text: var(--theme-header-text);
+  --color-theme-body: var(--theme-body-bg);
+  --color-theme-text: var(--theme-text-color);
+  --color-theme-card: var(--theme-card-bg);
+  --color-theme-card-border: var(--theme-card-border);
+  --color-theme-feature: var(--theme-feature-bg);
+  --color-theme-feature-text: var(--theme-feature-text);
+  --color-theme-hero-overlay: var(--theme-hero-overlay);
+  --color-theme-divider: var(--theme-divider);
+  --color-theme-footer: var(--theme-footer-bg);
+  --color-theme-footer-text: var(--theme-footer-text);
+  --color-theme-footer-heading: var(--theme-footer-heading);
+  --color-theme-footer-border: var(--theme-footer-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--theme-body-bg);
+  color: var(--theme-text-color);
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--theme-body-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--theme-divider);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-red);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}

@@ -1,0 +1,25 @@
+{
+  "themeName": "Clean",
+  "themeKey": "clean",
+  "description": "Modern Clean styling utilizing comfortable light off-whites, neutral dividers, and strong crimson accents.",
+  "variables": {
+    "theme-header-bg": "#faf9f6",
+    "theme-header-border": "rgba(231, 229, 228, 0.5)",
+    "theme-header-text": "#1c1917",
+    "theme-body-bg": "#f5f5f4",
+    "theme-text-color": "#292524",
+    "theme-card-bg": "#ffffff",
+    "theme-card-border": "rgba(231, 229, 228, 0.4)",
+    "theme-feature-bg": "#f4ecdb",
+    "theme-feature-text": "#8B1C13",
+    "theme-hero-overlay": "rgba(245, 245, 244, 0.4)",
+    "theme-divider": "#D4AF37",
+    "theme-footer-bg": "#faf9f6",
+    "theme-footer-text": "#4e463d",
+    "theme-footer-heading": "#1c1917",
+    "theme-footer-border": "rgba(231, 229, 228, 0.8)",
+    "brand-red": "#8B1C13",
+    "brand-red-dark": "#6C140E",
+    "brand-gold": "#D4AF37"
+  }
+}

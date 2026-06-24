@@ -1,0 +1,6 @@
+{
+  "name": "Great Wall Traditional Medicine",
+  "description": "An elegant, modern presentation and product catalog platform for Great Wall Traditional Medicine, showcasing classic oriental herbal pain-killing liniments, sprays, and organic wellness tonics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
